@@ -17,3 +17,4 @@ Data was collected through a three stage process:
 
 Output: scale readings at set intervals – m
 
+In the stepped-tilt-trials are the folders containing the trials of each powder. The clean .csv files outside the trials folder contain the just mass of their respective trials for uploading data to Relevon. The parameter.py files, stat_config.py file, and relevon_model.py file are also for Relevon.
